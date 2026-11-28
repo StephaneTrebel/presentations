@@ -49,7 +49,7 @@
     <div class="flex-column">
       <span style="font-size: 3rem">Vos feedbacks 🫶</span>
       <img
-        src="assets/qr-code-devfest-toulouse.svg"
+        src="assets/qrcode-devfest-dijon-openfeedback.png"
         style="width: 20vw"
         alt="QR Code pointant vers le feedback de cette conférence"
       />

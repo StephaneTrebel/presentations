@@ -1206,13 +1206,21 @@ async fn create_user(
 
 ## Et le monde des Rustacé-es(c) va vite, très vite… 🏃💨
 
-## Dioxus, le framework isomorphique !
+## Dioxus, le framework réellement isomorphique !
 
 !image(assets/dioxus-intro.png,,1300)
 
 ## On peut littéralement tout faire avec 🤯
 
 !image(assets/dioxus-montage.png,,1500)
+
+## Moins big, mais tout aussi bang: Tauri 💫
+
+!image(assets/tauri.png,,800)
+
+/*
+Dioxus et Tauri permettent de créer des applications desktop et mobiles avec Rust. Dioxus sert à écrire l’interface elle-même en Rust, tandis que Tauri permet d’intégrer une interface web de son choix à une application installable.
+*/
 
 ## Vous venez plutôt de Rails et RoR ? No problemo…y a Loco 🚆
 
