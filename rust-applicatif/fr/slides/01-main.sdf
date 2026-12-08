@@ -862,7 +862,7 @@ let my_error = LoginError::AuthError("Oulà !");
 dbg!(&my_error)
 ```
 
-## Sauf que LoginError n'est pas un type élémentaire...
+## Sauf que LoginError n'est pas un type basique...
 
 ```rust
 +---------------------------------------------------------+
@@ -971,7 +971,7 @@ Caused by:
 */
 
 
-## Idée: je veux customiser la manière de loguer de mes variables 🤔
+## Idée: je veux customiser la manière de logger mes variables 🤔
 
 ```rust
 trait Loggable { fn log(&self); }
