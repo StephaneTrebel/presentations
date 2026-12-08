@@ -64,7 +64,7 @@ Bon, c'est pas tout ça, revenons à Laurie
 Notes: Notre Laurie s'attaque donc à la base de code de son équipe, d'ailleurs entièrement composée de juniors comme elle, et c'est un vrai plat de spaghetti ! Ardente et motivée elle commence à mettre de l'ordre là-dedans, pour vite se rendre compte que quoi qu'elle touche, une autre partie de la page se casse la figure...un vrai Mikado !
 
 
-<img class="r-stretch" src="assets/dawn-of-the-dead-1978-zombies.png" alt="Des collègues pas très ouverts d'esprits">
+<img class="r-stretch" src="assets/dawn-of-the-dead-1978-zombies.webp" alt="Des collègues pas très ouverts d'esprits">
 Notes: Et elle se fait vite reprendre par ses collègues car tout le sprint en prend pour son grade avec ses bugs à répétition. Oui les boutons sont moches, oui il y a du contenu qui bouge au chargement, mais tout ça c'est pour corriger d'autres bugs bien plus gênants !
 
 
@@ -112,7 +112,7 @@ Règle scout: toujours laisser l'endroit plus propre qu'on l'a trouvé
 Allez, on retourne voir comment va Laurie...
 
 
-<img class="r-stretch" src="assets/michael-myers-nonono.gif" alt="Le seul, l'unique, Michael Myers, ne valide pas ta PR">
+<img class="r-stretch" src="assets/michael-myers-nonono.webp" alt="Le seul, l'unique, Michael Myers, ne valide pas ta PR">
 Notes: La voilà aux prises d'un individu peu recommandable, un Tech Lead nommé "Michael", qui lui dit qu'elle a intérêt à bosser car la couverture de code est passée en-dessous des 80%, ce qui est contraire à la politique de l'entreprise, et donc que sa PR restera bloquée dans la CI, épissétou !
 
 
@@ -137,7 +137,7 @@ Si vous leur mettez la pression à un sujet, leur énergie sera dépensée non p
 mais pour pervertir le thermomètre à moindre effort.
 
 
-<img class="r-stretch" src="assets/meta-lois-goodhart.png" alt="Ah, tous ces KPIs éclatés au sol">
+<img class="r-stretch" src="assets/meta-lois-goodhart.webp" alt="Ah, tous ces KPIs éclatés au sol">
 
 
 Comment éviter de casser le thermomètre ?
@@ -183,7 +183,7 @@ Corollaire:
 Notes: Timing: 12:24
 
 
-<img class="r-stretch" src="assets/dunning-kruger.png" alt="Un graphe tiré de l'étude de Dunning et Kruger">
+<img class="r-stretch" src="assets/dunning-kruger.webp" alt="Un graphe tiré de l'étude de Dunning et Kruger">
 Notes: Voilà le graph originel de l'étude.
 Alors on a dit beaucoup de bêtises sur DK, notamment dans le cadre de l'étude de la porosité des gens à la désinformation. Il y a d'ailleurs apparemment des différences culturelles qui tempéreraient tout ça.
 
@@ -240,7 +240,7 @@ Soit on sous-estime parce que Dunning Kruger, Chesterton, Conway, etc.
 Soit on sur-estime parce que bon, on a dit qu'on s'occupait de trois tickets dans le sprint donc on ne pas s'en rajouter plus que ça, hein les gens ! 😉
 
 
-<img class="r-stretch" src="assets/dhh-software-estimates-never-worked.png" alt="Article de DHH: Software estimates have never worked and never will">
+<img class="r-stretch" src="assets/dhh-software-estimates-never-worked.webp" alt="Article de DHH: Software estimates have never worked and never will">
 Notes: Et ça reste un sujet qui fait régulièrement l'actualité !
 
 On a beau faire des story points, des tailles de Tshirts, etc. ça fonctionne rarement.
@@ -310,7 +310,7 @@ Sur ces sages paroles, Laurie repart à l'assaut de sa page Panier
 Notes: Elle décide d'appliquer ce qu'elle a appris, et elle se rend compte qu'elle pourrait dramatiquement simplifier son code si elle affichait chaque produit dans une page dédiée: en effet elle pourrait réutiliser la page d'affichage des produits dans le catalogue ! Woah, pourquoi n'y a t'elle pas pensé avant ? En plus ça corrigerait pas mal de bugs qu'elle avait lorsqu'elle s'est prise la Palissade de Chesterton ! Coup double, donc ?
 
 
-<img class="r-stretch" src="assets/john-carpenters-the-thing-dog.png" alt="Un joli chien">
+<img class="r-stretch" src="assets/john-carpenters-the-thing-dog.webp" alt="Un joli chien">
 
 C'est qui la belle complexité ? Oui c'est toi, oui c'est toi !
 
@@ -389,7 +389,7 @@ Et même, documenter les changements c'est pas facile. Celleux qui ont déjà fa
 Et, pour les briques qui sont utilisées par des clients internes, rappelez que le client est tout autant responsable de ce qu'il accepte que vous êtes responsables de ce que vous livrez: ils ont le droit, et l'obligation morale, de faire des tests, non mais !
 
 
-<img class="r-stretch" src="assets/linus-was-right.png" alt="Linus a toujours raison">
+<img class="r-stretch" src="assets/linus-was-right.webp" alt="Linus a toujours raison">
 Notes: Rappelez vous Linus Torvalds: WE DO NOT BREAK USERSPACE!
 
 D'ailleurs on pourrait légitimement me faire remarquer que Linus n'est pas très bienveillant, là, mais au-delà de la forme, son message est un message de bienveillance à l'égard de _ses_ utilisateurs. S'il pète un câble, c'est bien parce que l'un des mainteneurs du noyau a décidé de privilégier son expérience aux dépens de celle de ces utilisateurs. C'est là qu'est le drame !

@@ -2,19 +2,19 @@ Bienvenue ! 👋
 Notes: Bienvenue tout le monde !
 
 
-<img class="r-stretch" src="assets/you-are-here.png" alt="You are here">
+<img class="r-stretch" src="assets/you-are-here.webp" alt="You are here">
 Notes: Bravo, vous faites partie des 36 % !
 
 Et je suis très intéressé par savoir un peu pourquoi vous vous intéressez à HTMX !
 
 
-<img class="r-stretch" src="assets/complexity-bad.png" alt="Complexity BAD !">
+<img class="r-stretch" src="assets/complexity-bad.webp" alt="Complexity BAD !">
 Notes: Moi, clairement, ce sont les memes qui m'ont d'abord attiré
 
 Puis, c'est la réflexion de fond qui m'a retenu...
 
 
-<img class="r-stretch" src="assets/he-is-always-memeing.png" alt="Carson Gross is always memeing. Always">
+<img class="r-stretch" src="assets/he-is-always-memeing.webp" alt="Carson Gross is always memeing. Always">
 Notes: Et sachez que même cette conférence est dans son viseur !
 (alors que je ne l'avais même pas pingé !)
 
@@ -53,7 +53,7 @@ il y a du "state" (cookies, localstorage), des API (caméra, micro, crypto),
 mais rien pour ORCHESTRER tout ça.
 
 
-<img class="r-stretch" data-src="assets/drowning-in-js.png" >
+<img class="r-stretch" data-src="assets/drowning-in-js.webp" >
 Réinventer la roue, constamment.
 Notes: Comment simplement gérer un État applicatif front alors que la session
 de l'utilisateur doit également être gérée côté Back (authentification,
@@ -92,13 +92,13 @@ Réinventer la roue c'est cher: on prend celle des voisins (left-pad, isEven, et
 Rocher de Sisyphe, quoi.
 
 
-<img src="assets/lazy-loading-lol.png"/>
+<img src="assets/lazy-loading-lol.webp"/>
 Notes: Oui je sais Linkedin c'est le mal.
 
 Mais c'est partout maintenant. Ce n'est pas juste "le Back", c'est un ensemble.
 
 
-<img src="assets/js-bloat.png"/>
+<img src="assets/js-bloat.webp"/>
 Notes: Ça veut tout dire, non ?
 
 On fait plus compliqué, alors qu'on devrait faire plus simple
@@ -106,7 +106,7 @@ On fait plus compliqué, alors qu'on devrait faire plus simple
 Surtout sur du CRUD
 
 
-<img class="r-stretch" src="assets/eroom-law.png" alt="La loi d'EROOM">
+<img class="r-stretch" src="assets/eroom-law.webp" alt="La loi d'EROOM">
 Notes: Et il y a d'autres tendances qui viennent alourdir encore le constat.
 Comme les sujets de GreenIT, lesquels viennent régulièrement nous rappeler que l'exigence de performance, et d'accessibilité, sont au cœur des enjeux de demain.
 
@@ -142,7 +142,7 @@ Mais dont le pitch est simple: vous avez déjà un framework pour faire du Web (
 Et donc vous n'avez pas (forcément) besoin de toute la sauce des frameworks #NoBuild
 
 
-<img class="r-stretch" src="assets/htmx-over-time.png" alt="La librairie qui monte, qui monte">
+<img class="r-stretch" src="assets/htmx-over-time.webp" alt="La librairie qui monte, qui monte">
 Notes: Rappeler que c'est peanuts comparé à React, bien évidemment.
 
 
@@ -242,12 +242,12 @@ L'important c'est la facilité de renvoyer du HTML, et de gérer le state côté
 
 C'est parti !
 
-<img class="r-stretch" data-src="assets/dora.png" >
+<img class="r-stretch" data-src="assets/dora.webp" >
 
 
 
 ## En gros, c'est PHP/Django/RoR ?
-<img class="r-stretch" data-src="assets/old-school.png" >
+<img class="r-stretch" data-src="assets/old-school.webp" >
 
 Notes: PHP a également beaucoup évolué !
 C'est de toute façon le moteur de 80% du Web (Wordpress)
@@ -343,7 +343,7 @@ Notes: Avoir constamment une réflexion sur 1/Le prochain MVP 2/La prochaine it�
 ## Pour aller plus loin
 
 
-<img class="r-stretch" src="assets/htmx-10-tips-for-building-SSR-HDA-applications.png" alt="Hypermedia Driven Apps">
+<img class="r-stretch" src="assets/htmx-10-tips-for-building-SSR-HDA-applications.webp" alt="Hypermedia Driven Apps">
 
 
 <ul role="list" class="custom-list-types">

@@ -20,11 +20,11 @@ Mais à chaque éditeur il y avait toujours quelque chose qui me gênait…
 - «Woah, le nouvel IDE à la mode ! VSCode, ça s'appelle ? C'est super, mais faut tout réapprendre 😫»
 
 
-<img class="r-stretch" src="assets/twitter-vscode-confusing.png" alt="Un tweet qui tacle la supposée simplicité de VSCode">
+<img class="r-stretch" src="assets/twitter-vscode-confusing.webp" alt="Un tweet qui tacle la supposée simplicité de VSCode">
 Notes: En plus de tout ça, je commençais à pas mal fatiguer de la fameuse "simplicité" vantée par les Éditeurs de Texte dits "modernes" alors qu'ils ont beaucoup de mal à gérer ce qui arrive après eux…
 
 
-<img class="r-stretch" src="assets/vscode-slow.png" alt="La liste des issues VSCode pour le mot-clé 'slow'">
+<img class="r-stretch" src="assets/vscode-slow.webp" alt="La liste des issues VSCode pour le mot-clé 'slow'">
 Notes: Donc oui, tout ça à commencer à me lasser, d'autant que c'est censé être mon outil de travail…
 
 
@@ -35,7 +35,7 @@ Notes: Et pour finir, qui me garantit que mon éditeur va vivre sur des années 
 Et en parallèle, la découverte de mon véritable ennemi…
 
 
-<img src="assets/jerry-high.png" alt="La souris Jerry, mais défoncée">
+<img src="assets/jerry-high.webp" alt="La souris Jerry, mais défoncée">
 Notes: Ah non, pas cette souris-là, recouche-toi Jerry ! Désolé !
 
 
@@ -43,7 +43,7 @@ Notes: Ah non, pas cette souris-là, recouche-toi Jerry ! Désolé !
 Notes: Cet ennemi-là ! Oui ! LA SOURIS ! 😠
 
 
-<img class="r-stretch" src="assets/rsi-mouse.png" alt="Un détail d'une des nombreuses études sur le lien TMS et souris">
+<img class="r-stretch" src="assets/rsi-mouse.webp" alt="Un détail d'une des nombreuses études sur le lien TMS et souris">
 Notes: Il n'est pas difficile de trouver des études qui établissent le lien manifeste entre certains TMS et l'utilisation régulière de la souris, et même pire: sur l'alternance entre utilisation du clavier et de la souris !
 
 C'est bel et bien CE GESTE, qui va vous fiche le poignet en l'air !
@@ -57,7 +57,7 @@ Mais quand on a la maîtrise de ses dix doigts, quelle PURGE de devoir les soule
 
 
 
-<img class="r-stretch" src="assets/mon-vim-mentor.png" alt="Mon mentor sur Vim">
+<img class="r-stretch" src="assets/mon-vim-mentor.webp" alt="Mon mentor sur Vim">
 Notes: C'est à peu près à ce moment-là que j'ai rencontré ce gars-là. Un sysadmin Linux qui fait honneur à cette terminologie en étant en parallèle un développeur C/C++ qui sait ce qu'il fait.
 
 Et un Vimiste confirmé.
@@ -72,7 +72,7 @@ C'est comme ça que je suis devenu Vimiste, puis Neovimiste 😁
 
 Assez causé, ptite démo !
 
-<img class="r-stretch" src="assets/dora.png" alt="Dora l'exploratrice">
+<img class="r-stretch" src="assets/dora.webp" alt="Dora l'exploratrice">
 Notes: À montrer
 - Les modes (Normal, Insert, Command, Visual)
 - Les "mouvements", comme b/w/t/T/f, mais aussi leur composition avec les modes ("ciw" par exemple)
@@ -96,7 +96,7 @@ On récapitule:
 - Et tout le reste (la leader key, les buffers, les macros, etc.)
 
 
-<img class="r-stretch" src="assets/mastering-vim.gif" alt="Maîtriser Vim c'est comme être opérateur dans The Matrix">
+<img class="r-stretch" src="assets/mastering-vim.webp" alt="Maîtriser Vim c'est comme être opérateur dans The Matrix">
 Un développeur pratiquant Vim régulièrement
 Notes: Plus je pratique vim, plus j'aime pratiquer vim. Aucun éditeur ne m'a fait ressentir ça !
 
@@ -107,7 +107,7 @@ On a un canal slack:  #vim
 Recommandations: Articles de blog mouselessdev
 
 
-<img class="r-stretch" src="assets/vim-configs.png" alt="Les différentes configs Vim clés-en-main (Astro, NvChad, Lazyvim, etc.)">
+<img class="r-stretch" src="assets/vim-configs.webp" alt="Les différentes configs Vim clés-en-main (Astro, NvChad, Lazyvim, etc.)">
 
 Et si vous voulez commencer gentiment, il y ce qu'il faut !
 
@@ -136,7 +136,7 @@ Un gestionnaire de session superchargé à l'efficacité:
 
 What time is it ? It is Dora time !
 
-<img class="r-stretch" src="assets/dora.png" alt="Dora l'exploratrice">
+<img class="r-stretch" src="assets/dora.webp" alt="Dora l'exploratrice">
 
 
 
@@ -185,7 +185,7 @@ $ find . -type f -not -path "*target*" -not -path "*.git*" \
 …et là j'ai de quoi faire du TDD en Rust ! 💪
 
 
-<img class="r-stretch" src="assets/makefile.png" alt="Un Makefile, dans toute sa splendeur">
+<img class="r-stretch" src="assets/makefile.webp" alt="Un Makefile, dans toute sa splendeur">
 Et si ça va plus loin…un Makefile !
 
 
@@ -196,12 +196,12 @@ Alors, est-ce que tout ça, ça fait un "IDE" ?
 P'tet ben qu'oui, p'tet ben qu'non
 
 
-<img class="r-stretch" src="assets/my-neovim.png" alt="Mon repo neovim sur Github">
+<img class="r-stretch" src="assets/my-neovim.webp" alt="Mon repo neovim sur Github">
 
 Mais c'est <em>mon</em> "IDE"
 Et c'est ça qui compte 💗
 
 
-<img class="r-stretch" src="assets/sway.png" alt="Sway, un 'tilling window manager'">
+<img class="r-stretch" src="assets/sway.webp" alt="Sway, un 'tilling window manager'">
 
 Et pour le futur, tout gérer avec mon clavier, y compris…la partie GUI !

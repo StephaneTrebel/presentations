@@ -73,7 +73,7 @@ Notes: Pas grand-chose à ajouter à tout ça. Mais vous pouvez déjà noter que
 Allez, on retourne voir comment va notre Laurie...
 
 
-<img class="r-stretch" src="assets/michael-myers-nonono.gif" alt="Le seul, l'unique, Michael Myers, ne valide pas ta PR">
+<img class="r-stretch" src="assets/michael-myers-nonono.webp" alt="Le seul, l'unique, Michael Myers, ne valide pas ta PR">
 Notes: La voilà aux prises d'un individu peu recommandable, un Team Lead nommé "Michael", qui lui dit qu'elle a intérêt à bosser car la couverture de code est passée en-dessous des 80%, ce qui est contraire à la politique de l'entreprise, et donc que sa PR restera bloquée dans la CI, épissétou !
 
 
@@ -167,7 +167,7 @@ Soit on sous-estime parce que Dunning Kruger, Chesterton, Conway, etc.
 Soit on sur-estime parce que bon, on a dit qu'on s'occupait de trois tickets dans le sprint donc on ne pas s'en rajouter plus que ça, hein les gens ! 😉
 
 
-<img class="r-stretch" src="assets/dhh-software-estimates-never-worked.png" alt="Article de DHH: Software estimates have never worked and never will">
+<img class="r-stretch" src="assets/dhh-software-estimates-never-worked.webp" alt="Article de DHH: Software estimates have never worked and never will">
 Notes: Et ça reste un sujet qui fait régulièrement l'actualité !
 
 
