@@ -6,7 +6,7 @@ Merci pour l'invitation 💓
 
 ## .[full-image]
 
-!image(assets/laurie-strode.gif,Laurie Strode, notre héroïne,800)
+!image(assets/laurie-strode.webp,Laurie Strode, notre héroïne,800)
 
 /*
 Elle, c'est Laurie.
@@ -16,7 +16,7 @@ Et c'est la protagoniste de notre histoire.
 
 ## .[full-image]
 
-!image(assets/totally.gif,'Totally',1000)
+!image(assets/totally.webp,'Totally',1000)
 
 /*
 Laurie est jeune, insouciante, et elle rêve d'une chose: travailler avec ses amies dans l'univers merveilleux du développement Web.
@@ -24,7 +24,7 @@ Laurie est jeune, insouciante, et elle rêve d'une chose: travailler avec ses am
 
 ## .[full-image]
 
-!image(assets/michael-myers-lurking.gif,Michael Myers tout le temps là,1000)
+!image(assets/michael-myers-lurking.webp,Michael Myers tout le temps là,1000)
 
 /*
 Mais…elle ne se doute pas qu'elle est, malgré elle, suivie par des entités qui ne lui veulent pas, mais alors pas du tout, du bien !
@@ -139,7 +139,7 @@ Notre Laurie s'attaque donc à la base de code de son équipe, d'ailleurs entiè
 
 ## .[full-image]
 
-!image(assets/dawn-of-the-dead-1978-zombies.png,Des collègues pas très ouverts d'esprits,1000)
+!image(assets/dawn-of-the-dead-1978-zombies.webp,Des collègues pas très ouverts d'esprits,1000)
 
 ##### "Qu'est-ce que tu as faiiiiiiiis !?!"
 
@@ -206,7 +206,7 @@ To Be Defined
 
 ## .[full-image]
 
-!image(assets/michael-myers-nonono.gif,Michael Myers ne valide pas ta PR,1200)
+!image(assets/michael-myers-nonono.webp,Michael Myers ne valide pas ta PR,1200)
 
 ##### "SonarQube a dit NOPE !"
 
@@ -247,7 +247,7 @@ mais pour pervertir le thermomètre à moindre effort.
 
 ## .[full-image]
 
-!image(assets/meta-lois-goodhart.png,Ah tous ces KPIs éclatés au sol,1000)
+!image(assets/meta-lois-goodhart.webp,Ah tous ces KPIs éclatés au sol,1000)
 
 /*
 To Be Defined
@@ -321,7 +321,7 @@ Timing: 12:24
 
 ## .[full-image]
 
-!image(assets/dunning-kruger.png,Un graphe tiré de l'étude de Dunning et Kruger,1000)
+!image(assets/dunning-kruger.webp,Un graphe tiré de l'étude de Dunning et Kruger,1000)
 
 /*
 Voilà le graph originel de l'étude.
@@ -407,7 +407,7 @@ Soit on sur-estime parce que bon, on a dit qu'on s'occupait de trois tickets dan
 
 ## .[full-image]
 
-!image(assets/dhh-software-estimates-never-worked.png,Article de DHH: Software estimates have never worked and never will,1500)
+!image(assets/dhh-software-estimates-never-worked.webp,Article de DHH: Software estimates have never worked and never will,1500)
 
 /*
 Et ça reste un sujet qui fait régulièrement l'actualité !
@@ -421,7 +421,7 @@ On a beau faire des story points, des tailles de Tshirts, etc. ça fonctionne ra
 
 ## .[full-image]
 
-!image(assets/eloge-de-la-simplicite.png,,1200)
+!image(assets/eloge-de-la-simplicite.webp,,1200)
 
 /*
 Et la Loi de Parkinson, elle, est particulièrement pernicieuse car on va avoir tendance à prendre "la place disponible" dans notre emploi du temps, alors que si on avait rationalisé le temps on aurait pu faire plus de choses.
@@ -507,7 +507,7 @@ Elle décide d'appliquer ce qu'elle a appris, et elle se rend compte qu'elle pou
 
 ## .[full-image]
 
-!image(assets/john-carpenters-the-thing-dog.png,Un joli chien,1300)
+!image(assets/john-carpenters-the-thing-dog.webp,Un joli chien,1300)
 
 ##### C'est qui la belle complexité ? Oui c'est toi, oui c'est toi !
 
@@ -618,7 +618,7 @@ Et, pour les briques qui sont utilisées par des clients internes, rappelez que 
 
 ## .[full-image]
 
-!image(assets/linus-was-right.png,Linus a toujours raison,900)
+!image(assets/linus-was-right.webp,Linus a toujours raison,900)
 
 /*
 Rappelez vous Linus Torvalds: WE DO NOT BREAK USERSPACE!

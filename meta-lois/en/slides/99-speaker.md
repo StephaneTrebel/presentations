@@ -14,7 +14,7 @@ To Be Defined
 */
 
 ## .[full-image]
-!image(assets/combo-yt-twitch.png,,1600)
+!image(assets/combo-yt-twitch.webp,,1600)
 
 ##### Like and Subscribe ! 🫶
 
@@ -23,7 +23,7 @@ To Be Defined
 */
 
 ## .[full-image]
-!image(assets/permacodeur-aoc2025.png,,1600)
+!image(assets/permacodeur-aoc2025.webp,,1600)
 
 ##### One of my stream topics: Advent of Code...in Rust ! 🦀
 

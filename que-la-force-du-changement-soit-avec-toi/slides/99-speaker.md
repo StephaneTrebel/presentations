@@ -11,14 +11,14 @@
 
 
 ## .[full-image]
-!image(common/assets/combo-yt-twitch.png,,1800)
+!image(common/assets/combo-yt-twitch.webp,,1800)
 
 ## .[full-image]
-!image(common/assets/permacodeur-aoc2025.png,,1800)
+!image(common/assets/permacodeur-aoc2025.webp,,1800)
 
 
 ## .[full-image]
-!image(common/assets/permacodeur-commentaire-articles.png,,1800)
+!image(common/assets/permacodeur-commentaire-articles.webp,,1800)
 
 ## .[full-image]
 !image(common/assets/gt-software.svg,,1800)

@@ -12,10 +12,10 @@
 ## .[full-image]
 <div class="flex-column">
     <div class="flex-row">
-        <img src="assets/TADx_logo.png" style="width: 50vw" />
+        <img src="assets/TADx_logo.webp" style="width: 50vw" />
     </div>
     <div class="flex-row" style="margin-top: 10rem">
-        <img src="assets/neosoft.png" style="width: 25vw" />
+        <img src="assets/neosoft.webp" style="width: 25vw" />
         <img src="assets/sii.png" style="width: 15vw; margin-left: 100px;" />
         <img src="assets/acensi.png" style="width: 20vw; margin-left: 100px;" />
         <img src="assets/skolae.png" style="width: 20vw; margin-left: 100px;" />
@@ -117,7 +117,7 @@ Je vais procéder comme Joseph Campbell, à savoir que je vais avoir une petite 
 ## .[full-image]
 //@ < 10:00
 
-!image(assets/chapitre1-avant.png,,1800)
+!image(assets/chapitre1-avant.webp,,1800)
 
 /*
 Car il faut bien commencer quelque part, n'est-ce pas ?
@@ -143,7 +143,7 @@ Inspirons nous de Mitchell Hashimoto 😅
 
 ## .[full-image]
 
-!image(assets/gov-needotron.png,,700)
+!image(assets/gov-needotron.webp,,700)
 
 
 ## Le Départ
@@ -172,7 +172,7 @@ Parler de XZ
 
 ## Même au niveau personnel…
 
-!image(assets/dirigeant-licencie.png,,1200)
+!image(assets/dirigeant-licencie.webp,,1200)
 
 /*
 du tout, du tout, du tout...
@@ -211,11 +211,11 @@ Faut qu'on cause de Todd Park
 
 ## La refonte de HealthCare.gov
 
-!image(assets/todd-park-healthcare.png,,1500)
+!image(assets/todd-park-healthcare.webp,,1500)
 
 ## Un constat lapidaire
 
-!image(assets/todd-park-et-obama.png,,1300)
+!image(assets/todd-park-et-obama.webp,,1300)
 
 ## Le Départ
 # Franchir le premier Seuil
@@ -227,7 +227,7 @@ Ok, donc on est parti: on a un point de départ, un point de douleur qui doit ch
 
 ## .[full-image]
 
-!image(assets/my-child-oh-my-child.gif,,1000)
+!image(assets/my-child-oh-my-child.webp,,1000)
 
 ## Le Départ -> L'Initiation
 # Le Ventre de la Baleine
@@ -265,7 +265,7 @@ How does a project get to be a year behind schedule? One day at a time.
 
 ## .[full-image]
 
-!image(assets/chapitre1-apres.png,,1800)
+!image(assets/chapitre1-apres.webp,,1800)
 
 /*
 Vous n'avez pas encore changé le monde, mais vous avez changé de position : vous avez quitté le confort du statu quo. C'est cette première transformation qui rend le reste du voyage possible.
@@ -273,7 +273,7 @@ Vous n'avez pas encore changé le monde, mais vous avez changé de position : vo
 
 ## .[full-image]
 
-!image(assets/chapitre2-avant.png,,1800)
+!image(assets/chapitre2-avant.webp,,1800)
 
 
 ## L'Initiation
@@ -325,7 +325,7 @@ Véritables Prométhées, ces personnes écrivent des articles de blog, tournent
 
 ## .[full-image]
 
-!image(assets/tech-leaders.png,,800)
+!image(assets/tech-leaders.webp,,800)
 
 
 ## L'Initiation
@@ -344,7 +344,7 @@ Un gros risque, non ?
 
 ## .[full-image]
 
-!image(assets/du-cynisme.png,,800)
+!image(assets/du-cynisme.webp,,800)
 
 
 ## L'Initiation
@@ -370,7 +370,7 @@ Et vous savez quoi ? Vous allez perdre. Souvent. Parfois d'une manière spectacu
 
 ## Le REX de Verify
 
-!image(assets/audit-verify.png,,1000)
+!image(assets/audit-verify.webp,,1000)
 
 
 ## L'Initiation
@@ -380,7 +380,7 @@ Et vous savez quoi ? Vous allez perdre. Souvent. Parfois d'une manière spectacu
 ## .[full-image]
 //@ < 26:00
 
-!image(assets/i-can-do-this-all-day.png,,1000)
+!image(assets/i-can-do-this-all-day.webp,,1000)
 
 /*
 <br>
@@ -409,7 +409,7 @@ Personnellement, j'aime à penser que ce fameux superpouvoir c'est ce qui nous t
 
 ## .[full-image]
 
-!image(assets/chapitre2-apres.png,,1800)
+!image(assets/chapitre2-apres.webp,,1800)
 
 /*
 Les épreuves ne sont pas seulement des obstacles : elles ont modifié votre regard, vos réflexes et votre capacité à agir. Mais cette capacité doit désormais retourner vers le collectif.
@@ -418,7 +418,7 @@ Les épreuves ne sont pas seulement des obstacles : elles ont modifié votre reg
 ## .[full-image]
 //@ < 30:00
 
-!image(assets/chapitre3-avant.png,,1000)
+!image(assets/chapitre3-avant.webp,,1000)
 
 
 /*
@@ -463,7 +463,7 @@ Sans compter qu'il devient alors très facile de devenir irremplaçable. Être l
 
 ## .[full-image]
 
-!image(assets/frances_haugen_testimony.png,,1000)
+!image(assets/frances_haugen_testimony.webp,,1000)
 
 
 /*
@@ -499,13 +499,13 @@ Ce n'est que parce que vous produisez un Changement qui va avoir des conséquenc
 <div class="flex-row">
     <div class="flex-column">
       <img
-        src="assets/charity-1.png"
+        src="assets/charity-1.webp"
         style="width: 100%"
       />
     </div>
     <div class="flex-column">
       <img
-        src="assets/charity-2.png"
+        src="assets/charity-2.webp"
         style="width: 100%"
       />
     </div>
@@ -543,7 +543,7 @@ On vous fait confiance, à raison. Ça ne dure pas longtemps, donc il faudra en 
 
 ## .[full-image]
 
-!image(assets/egoless-development.png,,1000)
+!image(assets/egoless-development.webp,,1000)
 
 ## Le Retour
 # La Liberté de Vivre
@@ -565,7 +565,7 @@ Il y a désormais d'autres Changements à effectuer, parfois plus ambitieux, par
 
 ## .[full-image]
 
-!image(assets/chapitre3-apres.png,,1000)
+!image(assets/chapitre3-apres.webp,,1000)
 
 /*
 Le savoir ne transforme que lorsqu'il revient vers les autres et prend place dans leur réalité. Le parcours est accompli, mais ce n'est pas une fin.
@@ -573,7 +573,7 @@ Le savoir ne transforme que lorsqu'il revient vers les autres et prend place dan
 
 ## .[full-image]
 
-!image(assets/monomythe-global.png,,1800)
+!image(assets/monomythe-global.webp,,1800)
 
 /*
 Le cercle se referme, et c'est précisément le propos : l'état atteint aujourd'hui devient la normalité depuis laquelle naîtra le prochain appel. Le Monomythe décrit une transformation, pas une ligne d'arrivée.

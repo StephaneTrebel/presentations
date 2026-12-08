@@ -14,14 +14,14 @@ To Be Defined
 */
 
 ## .[full-image]
-!image(assets/combo-yt-twitch.png,,1700)
+!image(assets/combo-yt-twitch.webp,,1700)
 
 /*
 To Be Defined
 */
 
 ## .[full-image]
-!image(assets/permacodeur-aoc2025.png,,1700)
+!image(assets/permacodeur-aoc2025.webp,,1700)
 
 /*
 To Be Defined

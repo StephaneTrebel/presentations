@@ -9,10 +9,10 @@
         />
     </li>
     <li class="profile">
-        <img class="image" src="common/assets/www.png" alt="Un logo du World Wide Web" />
+        <img class="image" src="common/assets/www.webp" alt="Un logo du World Wide Web" />
     </li>
     <li class="profile">
-        <img class="image" src="common/assets/ferris.png" alt="Ferris, la mascotte de Rust" />
+        <img class="image" src="common/assets/ferris.webp" alt="Ferris, la mascotte de Rust" />
     </li>
 </ul>
 
@@ -21,11 +21,11 @@
 <div> </div>
 
 
-<!-- .slide: data-background-image="common/assets/permacodeur-aoc2025.png" data-background-size="contain" -->
+<!-- .slide: data-background-image="common/assets/permacodeur-aoc2025.webp" data-background-size="contain" -->
 <div> </div>
 
 
-<!-- .slide: data-background-image="common/assets/permacodeur-commentaire-articles.png" data-background-size="contain" -->
+<!-- .slide: data-background-image="common/assets/permacodeur-commentaire-articles.webp" data-background-size="contain" -->
 <div> </div>
 
 <!-- .slide: data-background-image="common/assets/gt-software.svg" data-background-size="contain" -->
