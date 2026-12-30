@@ -11,143 +11,269 @@ Installez vous bien confortablement !
 déso pas déso
 */
 
-## Le problème avec le "Cloud" contemporain
+## Le problème avec le Cloud contemporain
+
+(ou plutôt, "les problèmes"...)
+
+## .[full-image]
+
+!image(assets/unisuper-suppression.png,https://www.theguardian.com/australia-news/article/2024/may/09/unisuper-google-cloud-issue-account-access,1500,,,true)
 
 /*
+On peut vous le supprimer
 */
 
-Ça ne vous appartient pas, donc du jour au lendemain:
-on peut le couper de manière arbitraire
-on peut changer le prix quand on veut
-on peut regarder ce qu'il se passe dedans
-les abstractions "suintent" méchamment dans votre code
-l'effet réseau est terrible (en particulier sur tout ce qui est social)
+## .[full-image]
 
-## Et il y a les problématiques indirectes
+!image(assets/restrictions-github.png,https://techcrunch.com/2019/07/29/github-ban-sanctioned-countries/,1000,,,true)
 
-vous donnez des sous à des gens qui vont faire "des trucs" avec
-vous donnez de la visibilité à des technologies + ou - ouvertes
-vous alimentez des économies/grilles énergétiques qui sont + ou - sympatoches
+/*
+On peut vous le couper
+*/
 
-Bref, vous payez pas cher et c'est très souvent "up", ce qui est indirectement du pognon (maintenance, ops, etc.)
+## .[full-image]
+
+!image(assets/blocage-tiktok.png,https://www.20minutes.fr/societe/4146435-20250401-blocage-tiktok-decrete-gabriel-attal-nouvelle-caledonie-2024-juge-illegal,1200,,,true)
+
+/*
+Et ça n'arrive pas qu'au USA hein...
+*/
+
+## .[full-image]
+
+!image(assets/social-media-rule-change.png,https://www.hollywoodreporter.com/business/digital/social-media-giants-top-creators-terms-of-service-1235228680/,1200,,,true)
+
+/*
+On change les règles du jeu quand ça nous arrange...
+*/
+
+## .[full-image]
+
+!image(assets/terraform-leaky-abstractions.png,https://silvio.cloud/posts/terraform-in-production-part-3-the-module-dilemma-abstractions-and-versioning,1500,,,true)
+
+/*
+On change les règles du jeu quand ça nous arrange...
+
+et sans oublier l'effet réseau qui est TERRIBLE
+*/
+
+## Et il y a les problématiques indirectes...
+
+## Vous donnez des sous à des gens qui vont faire "des trucs" avec
+(coucou ICE 👋)
+
+## Vous donnez de la visibilité à des technologies + ou - ouvertes
+(coucou Tailscale 👋)
+
+## Vous alimentez des économies/grilles énergétiques qui sont + ou - sympatoches
+(coucou Donald 👋)
+
+## Bref:
+# Y en a MARRE 😠
+
+!image(assets/wdww.jpg,,800,,,true)
+
+/*
+Bref, vous payez pas cher juste parce c'est très souvent "up", ce qui est indirectement du pognon (maintenance, ops, etc.)
 Mais vous le payez d'une manière ou d'une autre
+*/
 
-## Moi, ça me gave, et vous ?
+## Donc on va faire autrement, et si possible ensemble 😌
 
-## Donc on va faire autrement, et si possible ensemble
+(en toute franchise ça me faisait aussi un nouveau créneau de stream 😛)
 
-(en toute franchise ça me faisait aussi un créneau de stream en plus 😛)
+/*
+Je crois de plus en plus dans le pouvoir des coïncidences
+*/
 
 ## On ne va pas causer Dev, mais Archi
 
-## Mes exigences non-fonctionnelles:
-
-- Sécurité maximale, je ne veux pas laisser l'ombre d'une possibilité de PWNAGE
-- le "minimum" de code, le maximum de "tuyauterie" -> Minimiser la maintenance, maximiser ma compréhension
-- Automatiser tout ce qui peut l'être
-- Rien en dur
-- Infrastructure a minima européenne (et pourquoi j'ai choisi un Suisse comme infomaniak, spoiler la France ça craint)
-- Up le plus souvent possible, mais j'en fais pas ma priorité absolute
-- Le prix n'est pas mon obsession. Je ne roule pas sur l'or, mais je comprends que tout a un prix
-- Vendor lock-in MINIMAL, voire nul: je dois pouvoir débrancher un service pour le remplacer par un autre. Les standards (OIDC, Webauthn, etc.) avant tout
-- GitOps car c'est bien
-- Backup simplissime, je ne veux pas avoir à galérer le jour J
-- PRA à faire, car tout est possible, y compris basculer sur un serveur physique à la maison en cas de catastrophe
+/*
+Tfaçon, à part quelques permacodeurs et permacodeuses, plus personne ne Dev, non ?
+*/
 
 ## Mes exigences fonctionnelles:
 
-- Forge (stocker du code + Avoir des workflows sur ce code)
-- Stocker mon contenu (vidéos, shorts, blog, posts, messagerie instantanée, etc.)
-- Stocker des données sensibles (mots de passes, clés)
-- Avoir une partie publique et une partie privée, inaccessible hors VPN
-- Fédérer mon contenu avec les plateformes diverses et (a)variées.
-- Minimiser mes interactions manuelles quand je créé ou publie du contenu
-- Monitoring parce que sinon chuis aveugle
+- **VPN** (et délimiter une partie *publique* d'une *privée*)
+- **Forge** (code + workflows)
+- **SSO** (jpp des mots de passe…)
+- **Stocker** mon contenu (vidéos, shorts, blog, posts, messagerie, données sensibles, etc.)
+- **Fédérer** mon contenu avec les plateformes diverses libres ou non ("Algorithmes"…)
+- **Minimiser mes actions manuelles** autour de la gestion de mon contenu
 
-## Le déroulé
+## Mes exigences non-fonctionnelles:
 
-(et donc sur quoi je suis parti)
+- Vendor lock-in MINIMAL, voire nul
+- **Sécurité maximale**, je ne veux pas laisser l'ombre d'une possibilité de PWNAGE
+- **GitOps** car on veut le "minimum" de code et le maximum de "tuyauterie"
+- Infrastructure a minima **européenne** (ptet même héberger ça chez moi, avec un **PRA**)
+- **Monitoring** parce que sinon je suis aveugle
 
-## Obsidian
+/*
+- Je dois pouvoir débrancher un service pour le remplacer par un autre. Les standards (OIDC, Webauthn, etc.) avant tout<br>
+- "Minimiser la maintenance, maximiser ma compréhension"<br>
+- Automatiser tout ce qui peut l'être, notamment les backup<br>
+- Rien en dur<br>
+- Évoquer pourquoi j'ai choisi un Suisse comme infomaniak, spoiler la France ça craint<br>
+- Up le plus souvent possible, mais j'en fais pas ma priorité absolute
+*/
+
+## Mes compromis
+
+- Le **prix** n'est pas mon obsession. Je ne roule pas sur l'or, mais je comprends que tout a un prix
+- Ça va me demander du **temps** et des **efforts** (mais la commu est là pour ça 💗)
+- On y va progressivement, en expérimentant (merci le Streaming !) -> Pas de "ASAP ! 🤪"
+
+## Alors, qu'est-ce qu'on a fait ?
+
+## Obsidian .[split title-top text-left]
 # Le centre de contrôle
 
-Pourquoi ?
-  - C'est génial pour l'édition de Markdown
-  - Y a des plugins utiles comme Kanban ou Excalidraw (idéal pour un stream)
-  - Reste du markdown donc commitable (sauf le workspace.json DE SES MORTS)
-  - Y a un plugin Neovim très bien
-  - Parfaitement compatible avec un LLM (utilisé pour automatiser la recherche Web des solutions versus les exigences fonctionnelles et non-fonctionnelles)
-Pourquoi pas ?
-  - C'est pas ultra-nécessaire si vous savez où vous allez (moi pas, donc bon)
+<div class="content">
+  <div>
+    <strong>Bénéfices</strong>
+    <ul>
+      <li>C'est génial pour l'édition de Markdown (et donc dans git)</li>
+      <li>
+        Y a des plugins utiles comme Kanban ou Excalidraw (idéal pour un stream)
+      </li>
+      <li>Y a un plugin Neovim très bien 😍</li>
+      <li>
+        Parfaitement compatible avec un LLM (par ex. utilisé pour automatiser la
+        recherche Web des solutions vs les exigences fonctionnelles et
+        non-fonctionnelles)
+      </li>
+    </ul>
+  </div>
+  <div>
+    <strong>Contraintes</strong>
+    <ul>
+      <li>
+        C'est pas ultra-nécessaire si vous savez où vous allez (moi pas, donc
+        bon 😅)
+      </li>
+    </ul>
+  </div>
+</div>
 
-## Infomaniak
-# L'infra
+## Infomaniak .[split title-top text-left]
+# L'infrastructure pure
 
-Pourquoi ?
-  - Suisse (la fameuse neutralité, même si, bon c'est, pas E2E encrypted)
-  - Prise en main très simple (et en passant kSuite/kDrive/kMeet c'est génial)
-  - Support de technologies telles rclone pour le Backup
-Pourquoi pas ?
-  - Pas français (cocorico ?)
-  - Assez cher (et ça va TRIPLER bientôt)
-  - Les maintenances sont parfois assez violentes (et il y en a beaucoup en ce moment)
-
-## Pangolin
-# Le VPN
-
-Pourquoi ?
-  - Basée sur Wireguard (comme beaucoup de solutions)
-  - Tailscale et autres solutions basées sur un SaaS (Netbird) -> Out.
-  - Headscale m'a donné mal à la tête -> Out.
-  - Supporte le provisionnement (donc proche du GitOps !) avec des "blueprints" (même si je ne l'ai vu que plus tard lol)
-  - Démarrable avec un compose.yaml
-  - OIDC et Passkeys
-  - Autoprovisionnement des certificats avec ACME/Letsencrypt (ou autre service compatible). Game changer de pouvoir avoir le HTTPS en front 💓
-  - Y a une GUI, c'est cool
-  - Appli Android
-  - ACLs
-  - Déclarer un site consiste à déployer un conteneur Pangolin-CLI ou Newt avec les bon credentials, parfait pour du compose.yml
-Pourquoi pas ?
-  - Setup des ressources pas forcément évident (en particulier les différences entre publiques et privées)
-  - Monitoring pas livré de base
-  - Moins connu que Tailscale, donc probablement moins supporté/attaqué (et donc potentiellement troué plus longtemps)
-
-## Forgejo
-# La Forge
-
-Pourquoi ?
-  - Fork résolument open source de Gitea, avec une réelle volonté d'offrir une alternative à GitHub/Lab
-  - Forgejo Actions (basé sur les GHA)
-  - Support de l'OIDC
-  - HTMX <3
-  - Tangled est trop neuf et l'atproto m'est encore obscur, Gitea a une entreprise derrière, Gitroot est trop peu connu
-  - Support le mirroring de/vers GitHub (ma source de code actuelle)
-Pourquoi pas ?
-  - Franchement je sais pas, ça coche toutes les cases 😅
+<div class="content">
+  <div>
+    <strong>Bénéfices</strong>
+    <ul>
+      <li>Suisse 🇨🇭 (la fameuse neutralité, même si, bon c'est, pas chiffré E2E)</li>
+      <li>Simple et sécurisé (Passwordless, firewall + filtrage IP, etc.)</li>
+      <li>Support de technologies Open Sources telles <strong>rclone</strong> pour le Backup</li>
+    </ul>
+  </div>
+  <div>
+    <strong>Contraintes</strong>
+    <ul>
+      <li>Pas français (cocorico ? 🐓)</li>
+      <li>Assez cher (et ça va TRIPLER bientôt 💸)</li>
+      <li>Les maintenances sont parfois assez brutales (sécurité oblige)</li>
+      <li>Leur récent passage en Bourse pourrait susciter des envies...contradictoires</li>
+    </ul>
+  </div>
+</div>
 
 
-## Rauthy
+## Pangolin .[split title-top text-left]
+# Le VPN énervé
+
+<div class="content">
+  <div>
+    <strong>Bénéfices</strong>
+    <ul>
+      <li>Basée sur <strong>Wireguard</strong></li>
+      <li>Démarrable avec un <strong>compose.yml</strong></li>
+      <li>Supporte le <strong>provisionnement</strong> avec des "blueprints"</li>
+      <li>ACLs, <strong>OIDC et Passkeys</strong>. La totale</li>
+      <li>Autoprovisionnement des <strong>certificats</strong> avec ACME/Letsencrypt</li>
+      <li>Y a une GUI et une appli Android</li>
+      <li>Déclarer un "site" consiste à déployer un conteneur dans le réseau cible ("hole punching")</li>
+    </ul>
+  </div>
+  <div>
+    <strong>Contraintes</strong>
+    <ul>
+      <li>Setup des sites/ressources pas forcément évident (vocabulaire spécifique, blueprints pas toujours clairs)</li>
+      <li>Moins connu que Tailscale et consors, donc probablement moins supporté/attaqué (et donc potentiellement troué plus longtemps)</li>
+      <li>Monitoring pas livré de base</li>
+    </ul>
+  </div>
+</div>
+
+## Forgejo .[split title-top text-left]
+# La Forge ⚒️
+
+<div class="content">
+  <div>
+    <strong>Bénéfices</strong>
+    <ul>
+      <li>Fork résolument open source de Gitea</li>
+      <li>Forgejo Actions (basé sur les GHA)</li>
+      <li>Support de l'OIDC</li>
+      <li>HTMX 💓</li>
+      <li>Support le mirroring de/vers GitHub (ma source de code actuelle)</li>
+      <li>Alternatives: Tangled est trop neuf et l'atproto m'est encore obscur, Gitea a une entreprise derrière, Gitroot est trop peu connu</li>
+    </ul>
+  </div>
+  <div>
+    <strong>Contraintes</strong>
+    <ul>
+      <li>Découverabilité limitée par rapport à GitHub</li>
+    </ul>
+  </div>
+</div>
+
+
+## Rauthy .[split title-top text-left]
 # L'IAM
 
-Pourquoi ?
-  - OIDC et SSO possible
-  - Rust
-  - Support des passkeys
-  - (découvert entre-temps): support de comptes PASSWORDLESS 🤩
-  - Des release notes de zinzin écrites à la main
-Pourquoi pas ?
-  - Jeune. Volontaire, mais néanmoins jeune
-  - Keycloak trop lourd, Goauthentic est pas mal mais c'est en Go, pocket-id est vraiment pas mal mais passwordless par défaut et ça m'a fait peur 😂
+<div class="content">
+  <div>
+    <strong>Bénéfices</strong>
+    <ul>
+      <li>OIDC et SSO</li>
+      <li>Rust 🦀</li>
+      <li>Support des passkeys et des comptes PASSWORDLESS 🔒</li>
+      <li>Des release notes de zinzin écrites à la main</li>
+      <li>Alternatives: Keycloak trop lourd, Goauthentic est pas mal mais c'est en Go, pocket-id est vraiment pas mal mais passwordless par défaut et ça m'a fait peur 😂
+    </ul>
+  </div>
+  <div>
+    <strong>Contraintes</strong>
+    <ul>
+      <li>Jeune. Volontaire, mais néanmoins jeune #EffetLindy</li>
+    </ul>
+  </div>
+</div>
 
-## Matrix (et notamment `continuwuity`)
-# La communication
 
-Pourquoi ?
-  - C'est le plus connu, et même si l'activitypub et l'atproto viendront aussi en leur temps je voulais un réseau "qui a fait ses preuves"
-  - Fédération prévue dans le protocole
-  - Orienté "communication temps réelle" et donc parfait candidat pour remplacer Discord (ma cible)
-Pourquoi pas ?
-  - Nécessite d'avoir une "patte" ouverte sur le reste du monde pour la fédération. Pas ma préférence niveau sécurité, mais j'ai déjà le "problème" avec letsencrypt (cf Pangolin)
+## Matrix (avec `continuwuity`) .[split title-top text-left]
+# La communication rétro-futuriste
+
+<div class="content">
+  <div>
+    <strong>Bénéfices</strong>
+    <ul>
+      <li>C'est le plus connu, et même si Activitypub et l'AtProto viendront aussi en leur temps, je voulais un réseau "qui a fait ses preuves" 💪</li>
+      <li>Fédération prévue de base dans le protocole</li>
+      <li>Orienté "communication temps réelle" et donc parfait candidat pour remplacer Discord (ma cible 🎯)</li>
+    </ul>
+  </div>
+  <div>
+    <strong>Contraintes</strong>
+    <ul>
+      <li>Nécessite d'avoir une "patte" ouverte sur le reste du monde pour la fédération, mais j'ai déjà le sujet avec LetsEncrypt (Pangolin)</li>
+      <li>Les flux de fédération peuvent être…massifs suivant ce qu'on fait 🚚</li>
+    </ul>
+  </div>
+</div>
+
 
 ## L'évolution
 
